@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "Bolt Rush",
+  "short_name": "Bolt Rush",
+  "lang": "he",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#07173d",
+  "theme_color": "#07173d",
+  "icons": [
+    {"src":"bolt-192.png","sizes":"192x192","type":"image/png"},
+    {"src":"bolt-512.png","sizes":"512x512","type":"image/png"},
+    {"src":"bolt-mask.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}
